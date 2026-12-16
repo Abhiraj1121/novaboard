@@ -1,0 +1,14 @@
+{
+  "name": "NovaBoard",
+  "short_name": "NovaBoard",
+  "description": "Free interactive whiteboard with AI tools",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220",
+  "icons": [
+    { "src": "icon/novaboard-icon-512.png", "sizes": "192x192 512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
